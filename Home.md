@@ -21,7 +21,7 @@ This work started with the intent of translating `display_core.c` from CircuitPy
 * [Add ParallelBus Support](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/5) : the relocation to `paralleldisplay` has been implemented. However, all methods on (Blinka's) ParallelBus currently raise a `NotImplementedError`. This is unlikely to change in the near-term.
 * [Implement Dirty Rectangle Tracking](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/6) : implemented. More testing needed.
 * [Finish ColorConverter](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/7) : implemented. More testing needed
-* [Add Terminalio Support](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/9) : implemented. Currently only stdout is displated on the screen, NOT stderr. Lots and lots of testing needed.
+* [Add Terminalio Support](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/9) : implemented. Currently only stdout is displayed on the screen, NOT stderr. Lots and lots of testing needed.
 * [Add Unicode character support to fontio module](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/11) : not implemented. This should be achievable, but I've not attempted it yet.
 * [Display warning for zero width/height bitmap](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/32) : will need to be re-tested.
 * [Remove thread enabling/disabling for autorefresh](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/36) : may be fixed. The current implementation doesn't attempt to stop the thread. If the `auto_refresh` property is `False`, it sleeps and checks for it being `True` periodically.
