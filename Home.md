@@ -25,24 +25,20 @@ This work started with the intent of translating `display_core.c` from CircuitPy
 * [Add Unicode character support to fontio module](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/11) : not implemented. This should be achievable, but I've not attempted it yet.
 * [Display warning for zero width/height bitmap](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/32) : will need to be re-tested.
 * [Remove thread enabling/disabling for autorefresh](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/36) : may be fixed. The current implementation doesn't attempt to stop the thread. If the `auto_refresh` property is `False`, it sleeps and checks for it being `True` periodically.
-* [Add SH1107 display support](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/54) : implemented from the core. Partially tested. More testing needed, see below.
+* [Add SH1107 display support](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/54) : implemented from the core. Working. More testing needed.
 * [Much slower pitft touchscreen performance when using displayio](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/59) : not tested, but it is extremely likely that this will be even slower for now.
 * [Update OnDiskBitmap to match core](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/66) : implemented. Tested.
 * [remove the max_size parameter from displayio.Group](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/67) : implemented. I'm assuming it will be weeks or even months before this branch gets merged.
 
 ## Issues from Testing
 
-### ST7735R (Color SPI) - Color screen is inverted
+### ST7735R (Color SPI) - Working correctly
 
 [0.96" SPI Colour LCD (160x80)](https://shop.pimoroni.com/products/0-96-spi-colour-lcd-160x80-breakout) from Pimoroni. _(Driver ST7735S - using Adafruit_CircuitPython_ST7735R library)_
 
-The display appears perfectly EXCEPT that it is inverted. If I change the `init_sequence` in the library to invert the display, I get a correct non-inverted image. However, the driver code that Pimoroni use has the 'Invert Off' command sequence in it. I have so far been unable to figure out why I'm getting it inverted.
-
-### SH1107 (B&W I2C) - Only half the screen appears
+### SH1107 (B&W I2C) - Working correctly
 
 [1.12" Mono OLED (128x128, white/black) Breakout – I2C](https://shop.pimoroni.com/products/1-12-oled-breakout?variant=29421050757203) from Pimoroni. _(Driver SH1107 - using Adafruit_CircuitPython_DisplayIO_SH1107)_
-
-The display appears correctly EXCEPT that half of it is not displayed. If I change the `init_sequence` to have a `multiplex` ratio of 0x7F, the display works perfectly and the whole screen appears.
 
 ### SSD1608 / SSD1680 (eInk SPI) - Not working, not sure why
 [Inky pHAT Black&White](https://shop.pimoroni.com/products/inky-phat?variant=12549254938707) - SSD1608
