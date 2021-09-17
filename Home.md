@@ -17,7 +17,7 @@ This work started with the intent of translating `display_core.c` from CircuitPy
 * Phase 3 Decide how best to speed up the code, by further translating some of it to use `numpy` and maybe `PIL/Pillow`
 
 ## Open issues on Blinka DisplayIO
-* [Add ePaper Display Support](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/3) : theoretically implemented; not tested yet.
+* [Add ePaper Display Support](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/3) : theoretically implemented; testing has failed so far.
 * [Finish Shapes Support](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/4) : implemented, and tested. I can find very little example code. Example used from https://github.com/adafruit/circuitpython/issues/3201
 * [Add ParallelBus Support](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/5) : the relocation to `paralleldisplay` has been implemented. However, all methods on (Blinka's) ParallelBus currently raise a `NotImplementedError`. This is unlikely to change in the near-term.
 * [Implement Dirty Rectangle Tracking](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/6) : implemented. More testing needed.
