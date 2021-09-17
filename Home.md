@@ -31,7 +31,7 @@ This work started with the intent of translating `display_core.c` from CircuitPy
 * [Update OnDiskBitmap to match core](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/66) : implemented. Tested.
 * [remove the max_size parameter from displayio.Group](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/67) : implemented. I'm assuming it will be weeks or even months before this branch gets merged.
 
-## Issues from Testing
+## Testing
 
 ### ST7735R (Color SPI) - Working correctly
 
