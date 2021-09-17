@@ -8,12 +8,13 @@ This work started with the intent of translating `display_core.c` from CircuitPy
 
 ## Goals
 
-* To expose the same API as is exposed from core `displayio` in CircuitPython 7.  _Done, only partially tested_
-* To __not care__ about breaking changes in Blinka DisplayIO. More precisely, if the API in Blinka is not the same as the API in CircuitPython core, the API in the core takes precedence.
-* To translate `vectorio` as part of `displayio`. _Done, only partially tested_
-* To translate `bitmaptools` as part of `displayio`.  _Done, not tested_
-* [Phase 2] Testing. Testing. And lots more testing.
-* [Phase 3] Decide how best to speed up the code, by further translating some of it to use `numpy` and maybe `PIL/Pillow`
+* Phase 1
+   * Expose the same API as is exposed from core `displayio` in CircuitPython 7.  _Done, only partially tested_
+   * If the API in Blinka is not the same as the API in CircuitPython core, the API in the core takes precedence. Do not care about breaking changes in Blinka DisplayIO. _Done_
+   * To translate `vectorio` as part of `displayio`. _Done, only partially tested_
+   * To translate `bitmaptools` as part of `displayio`.  _Done, not tested_
+* Phase 2 Testing. Testing. And lots more testing.
+* Phase 3 Decide how best to speed up the code, by further translating some of it to use `numpy` and maybe `PIL/Pillow`
 
 ## Open issues on Blinka DisplayIO
 * [Add ePaper Display Support](https://github.com/adafruit/Adafruit_Blinka_Displayio/issues/3) : theoretically implemented; not tested yet.
