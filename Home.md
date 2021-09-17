@@ -1,4 +1,4 @@
-# Welcome to the Adafruit_Blinka_Displayio wiki of @lesamouraipourpre!
+# Adafruit_Blinka_Displayio re-development wiki
 
 Repository/Branch: https://github.com/lesamouraipourpre/Adafruit_Blinka_Displayio/tree/display-core
 
