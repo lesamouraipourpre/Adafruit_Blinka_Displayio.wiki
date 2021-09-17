@@ -42,7 +42,7 @@ This work started with the intent of translating `display_core.c` from CircuitPy
 [1.12" Mono OLED (128x128, white/black) Breakout – I2C](https://shop.pimoroni.com/products/1-12-oled-breakout?variant=29421050757203) from Pimoroni. _(Driver SH1107 - using Adafruit_CircuitPython_DisplayIO_SH1107)_
 
 ### SSD1608 / SSD1680 (eInk SPI) - Not working, not sure why
-[Inky pHAT Black&White](https://shop.pimoroni.com/products/inky-phat?variant=12549254938707) - SSD1608
-[Inky pHAT Yellow/Black/White](https://shop.pimoroni.com/products/inky-phat?variant=12549254905939) - Documented as SSD1608 which is only a B&W eInk controller, I'm assuming it is a SSD1680
+[Inky pHAT Black&White](https://shop.pimoroni.com/products/inky-phat?variant=12549254938707) - (SSD1608)
+[Inky pHAT Yellow/Black/White](https://shop.pimoroni.com/products/inky-phat?variant=12549254905939) - (Documented as SSD1608 which is only a B&W eInk controller, I'm assuming it is a SSD1680)
 
 I'm using a wiring loom to connect GP25 on the Raspberry Pi to GP8(CE0) on the pHAT. I have connected a 24MHz cheap signal analyzer to the loom and observed the expected SPI signals being sent. I need to re-re-check the wiring is as I think it is and the code matches the wiring.
