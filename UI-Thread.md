@@ -31,4 +31,4 @@ def fill_row(self, y: int, buffer: WriteableBuffer) -> WriteableBuffer:
 
 This implementation requires no knowledge about it and should operate transparently to the end user.
 
-This is currently on separate branch called `locking-refresh` and not merged into `display-core`.
+This is currently on separate branch called [locking-refresh](https://github.com/lesamouraipourpre/Adafruit_Blinka_Displayio/tree/locking-refresh) and not merged into [display-core](https://github.com/lesamouraipourpre/Adafruit_Blinka_Displayio/tree/display-core).
